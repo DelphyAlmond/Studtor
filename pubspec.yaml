@@ -1,0 +1,94 @@
+name: stud_platform
+description: "student platform for learning with tutors"
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# > defines the version and build number for your application.
+# < 1.X.XX followed by an optional build number separated by a + >
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+# Dependencies ( other packages )
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`.
+# To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  # Cupertino Icons font : for iOS style icons.
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # added [ + ]
+  # font_awesome_flutter: ^10.2.1
+  # table_calendar: ^3.0.8
+  lottie: ^3.3.2
+  dio: ^5.9.0
+  # rating_dialog: ^2.0.4
+  shared_preferences: ^2.0.15
+  provider: ^6.0.4
+
+  # The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# Flutter packages.
+flutter:
+
+  # > includes the Material Icons font
+  # - to use the icons in the material Icons class.
+  uses-material-design: true
+
+  # > add assets to your application < section >, like this:
+  assets: # [ ! ]
+    - resources/icons/
+    - resources/covers/
+  # else - it won't read the img
+
+  # [ ! ] Custom fonts
+  # > add a fonts section here:
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font.
+
+  fonts:
+     - family: Clother
+       fonts:
+         - asset: resources/fonts/TRY_Clother-Black.ttf
+           weight: 900
+         - asset: resources/fonts/TRY_Clother-Bold.ttf
+           weight: 700
+         - asset: resources/fonts/TRY_Clother-Regular.ttf
+           weight: 400
+           style: normal
+         - asset: resources/fonts/TRY_Clother-Light.ttf
+           weight: 100
+           # weight: FontWeight.w100
+
+     - family: MarvinVisions
+       fonts:
+         - asset: resources/fonts/MarvinVisions-Bold.otf
+           weight: 900
+
+  # [ * ] https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
