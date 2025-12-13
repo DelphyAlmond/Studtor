@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 class ThumbnailClipper extends CustomClipper<Path> {
   final double borderRadius;
-  final double circleRadius = 48;
+  final double circleRadius = 38;
   final int indentation = 6; // [ * ] space between for border illusion
   // -> take some % of the current screen:
   final double cutoutHeight;

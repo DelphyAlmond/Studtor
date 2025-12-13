@@ -12,6 +12,8 @@ class VideoModel {
   String? info;
   Category? category;
 
+  
+
   // <UPD requirements>
   // + link to module\lib.\course catalog with other video lessons
 
